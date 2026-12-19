@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-suse-maintenance
-description: Maintain SigmaOS-linux-suse (system): SigmaOS component: SigmaOS-linux-suse
+description: "Maintain SigmaOS-linux-suse (system): SigmaOS component: SigmaOS-linux-suse"
 ---
 
 # SigmaOS-linux-suse Maintenance & Parity Skill
