@@ -1,6 +1,6 @@
 # SigmaOS-linux-suse
 
-SigmaOS component: SigmaOS-linux-suse
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
